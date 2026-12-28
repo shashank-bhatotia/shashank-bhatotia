@@ -1,31 +1,29 @@
-## Hi, I'm Shashank 👋
+## I'm Shashank
 
-Full-stack product engineer. Rails on the backend, React Native on mobile.
+I build Rails and React Native apps. I fixed React Native too.
 
-I've spent nearly seven years at BigBinary building software end to end. Right now that's [Aligned Showings](https://www.alignedshowings.net), the scheduling and messaging platform MLS Aligned puts in front of a US network of listing services, used by more than 150,000 real-estate agents. A regulated workflow with real money behind it: the rules change often and getting it wrong is expensive.
+I'm a full-stack product engineer at BigBinary, where I've worked since October 2019.
 
-### React Native (Meta) contributor
+### The React Native fix
 
-I wrote the fix for an Android crash in React Native's animation system, where a mapped prop node could be removed mid-animation and take the app down. It [ships in React Native 0.87](https://github.com/react/react-native/commit/53369ed3216d973b52fd825001a53434137da4a6) via [#57298](https://github.com/react/react-native/pull/57298) and closes [#37267](https://github.com/react/react-native/issues/37267), open since 2023.
+An Android crash had been open since May 2023. If you left a screen mid-animation, React Native could look for a node that was already gone, and throw. My fix was merged in two days and shipped in 0.87.
 
-The crash only reproduced probabilistically on a device, so it went in with a regression test that reproduces the race deterministically. It cannot be reverted silently.
+[How I found it](https://shashank-bhatotia.github.io/posts/teardown-race.html), with a replay of the race. Or read the [pull request](https://github.com/react/react-native/pull/57298) and the [issue](https://github.com/react/react-native/issues/37267).
 
-Also upstream in react-native-app-auth: a broken iOS SSO login traced to a type boundary, where a JavaScript `state: null` reaches Objective-C as `NSNull` and reads as truthy. Open PR [#1125](https://github.com/FormidableLabs/react-native-app-auth/pull/1125).
+I also have an open fix for [react-native-app-auth](https://github.com/FormidableLabs/react-native-app-auth/pull/1125). An iOS login broke because a JavaScript `null` arrives in Objective-C as `NSNull`, which reads as true.
 
-### What I build now
+### What I work on
 
-**Aligned Showings.** Client product for MLS Aligned, Rails and React Native. I spend as much time on the workflow as on the code.
+**[Aligned Showings](https://www.alignedshowings.net)** is how real-estate agents in Arizona, Utah, Oregon, Wisconsin and other US markets book home showings. It passed 6 million approved showings in July 2026. I'm the only mobile developer, and I work on the Rails API too.
 
-**Neeto.** BigBinary's own SaaS suite. I own React Native apps in it end to end: user feedback, specs, implementation, debugging, code review, and the App Store and Play Store releases. neeto-ui-rn, one of the component libraries I help maintain, is the UI layer under six shipped iOS apps.
+**[Lovewick](https://lovewick.com)** is an app for couples, rated 4.8 on the App Store. I'm the only developer: iOS, Android and the Rails backend.
+
+**[Neeto](https://www.neeto.com/)** is BigBinary's own SaaS suite. I work on its React Native apps, and on [neeto-ui](https://github.com/bigbinary/neeto-ui).
 
 ### Stack
 
-**Backend** · Ruby on Rails, Ruby, PostgreSQL, PostGIS, Sidekiq, Redis, OpenSearch, REST APIs, OAuth2, AWS S3
-**Mobile** · React Native (iOS and Android), Redux, React Navigation, Mapbox, push notifications
-**Integrations** · RETS (MLS data), Twilio, PubNub
+Ruby on Rails, PostgreSQL, Redis, Sidekiq, OpenSearch, React Native, JavaScript, Redux, Jest
 
-I use AI tools every day, mostly to get through the boring parts faster. Nothing ships until I have reproduced and verified it.
+I use AI tools every day, and I treat what they write like a pull request from a stranger.
 
-I work remotely from Gurugram, India. Most interested in teams putting AI in front of real users, where being wrong has a cost.
-
-🔗 [Website](https://shashank-bhatotia.github.io) · [Email](mailto:shashankbhatotia@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shashank-bhatotia/)
+[Work](https://shashank-bhatotia.github.io/work.html) / [Resume](https://shashank-bhatotia.github.io/shashank-bhatotia-resume.pdf) / [LinkedIn](https://www.linkedin.com/in/shashank-bhatotia/) / [Email](mailto:shashankbhatotia@gmail.com)
