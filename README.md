@@ -2,7 +2,7 @@
 
 I build Rails and React Native apps. I fixed React Native too.
 
-I'm a full-stack product engineer at BigBinary, where I've worked since October 2019.
+I'm a full-stack product engineer at BigBinary, where I've worked since October 2019. I scope products with clients, build them, ship them to both app stores and keep them running.
 
 ### The React Native fix
 
@@ -14,15 +14,17 @@ I also have an open fix for [react-native-app-auth](https://github.com/Formidabl
 
 ### What I work on
 
-**[Aligned Showings](https://www.alignedshowings.net)** is how real-estate agents in Arizona, Utah, Oregon, Wisconsin and other US markets book home showings. It passed 6 million approved showings in July 2026. I'm the only mobile developer, and I work on the Rails API too.
+**[Aligned Showings](https://www.alignedshowings.net)** is a US home-showing platform with more than 6 million approved showings. I lead mobile, build the Rails APIs behind it and review the backend team's pull requests.
 
-**[Lovewick](https://lovewick.com)** is an app for couples, rated 4.8 on the App Store. I'm the only developer: iOS, Android and the Rails backend.
+**[Lovewick](https://lovewick.com)** is an app that reports 350,000 couples, rated 4.8 on the App Store. I own the whole stack: iOS, Android, the Rails backend and everything that keeps it running.
 
 **[Neeto](https://www.neeto.com/)** is BigBinary's own SaaS suite. I work on its React Native apps, and on [neeto-ui](https://github.com/bigbinary/neeto-ui).
 
+Earlier: a UK women's health app that I owned end to end (Trtle), and a Y Combinator-backed fashion startup (Riya Collective, W20).
+
 ### Stack
 
-Ruby on Rails, PostgreSQL, Redis, Sidekiq, OpenSearch, React Native, JavaScript, Redux, Jest
+Ruby on Rails, PostgreSQL, Redis, Sidekiq, OpenSearch, React Native, JavaScript, Redux, Jest, Heroku, Firebase, Sentry
 
 I use AI tools every day, and I treat what they write like a pull request from a stranger.
 
